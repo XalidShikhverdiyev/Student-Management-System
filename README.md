@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="./download.gif" width="100%" alt="Pixel Art Animation"/>
+</div>
+<div align="center">
 
 <img src="./download.gif" width="100%" alt="Student Management System Animated Campus"/>
 
