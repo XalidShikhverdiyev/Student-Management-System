@@ -1,40 +1,30 @@
 <div align="center">
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/XalidShikhverdiyev/Student-Management-System/main/download.gif" width="100%" alt="Pixel Art Animation"/>
-</div>
+<img src="./download.gif" width="100%" alt="Student Management System Animated Campus"/>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&height=70&lines=Student+Management+System;Welcome+to+the+Java+Universe;Manage+Students+Like+a+Pro;Create+%7C+Read+%7C+Update+%7C+Delete;Built+with+Java+and+Passion" alt="Animated Title"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2800&pause=1000&color=64FFDA&center=true&vCenter=true&width=850&lines=Welcome+to+Student+Management+System;Built+with+Java+and+Passion;Create+%7C+Read+%7C+Update+%7C+Delete;Exploring+Object-Oriented+Programming;Turning+Ideas+Into+Code..." alt="Typing Animation"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-7C3AED?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
-<img src="https://img.shields.io/badge/OOP-00C896?style=for-the-badge" alt="OOP"/>
-<img src="https://img.shields.io/badge/CRUD-0088FF?style=for-the-badge" alt="CRUD"/>
-<img src="https://img.shields.io/badge/Console-21262D?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Console"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Java-25%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-7C3AED?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+<img src="https://img.shields.io/badge/OOP-Implemented-00C896?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CRUD-Complete-00B4D8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Console-Application-242938?style=for-the-badge&logo=gnometerminal&logoColor=white"/>
 
 <br><br>
 
-<img src="https://img.shields.io/github/stars/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=FFD700&logo=github" alt="Stars"/>
-<img src="https://img.shields.io/github/forks/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=00D9FF&logo=github" alt="Forks"/>
-<img src="https://img.shields.io/github/issues/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=FF6B6B" alt="Issues"/>
-<img src="https://img.shields.io/github/last-commit/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=A78BFA" alt="Last Commit"/>
-<img src="https://img.shields.io/github/repo-size/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=00C896" alt="Repository Size"/>
-<img src="https://img.shields.io/github/languages/top/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=FF8C00" alt="Language"/>
+<img src="https://img.shields.io/github/stars/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=FFD700"/>
+<img src="https://img.shields.io/github/forks/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=00D9FF"/>
+<img src="https://img.shields.io/github/last-commit/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=A78BFA"/>
+<img src="https://img.shields.io/github/repo-size/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=64FFDA"/>
+<img src="https://img.shields.io/github/languages/top/XalidShikhverdiyev/Student-Management-System?style=flat-square&color=FF8C00"/>
 
 <br><br>
 
-### 🎓 Manage Students. Explore Java. Build Better Software.
-
-An interactive Java console application for managing student records using object-oriented programming and Java Collections.
-
-<br>
-
-<a href="#about">📖 About</a> •
+<a href="#about">🎓 About</a> •
 <a href="#features">✨ Features</a> •
 <a href="#demo">🎮 Demo</a> •
 <a href="#architecture">🏗️ Architecture</a> •
@@ -46,223 +36,62 @@ An interactive Java console application for managing student records using objec
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:58A6FF,50:A78BFA,75:00D9FF,100:0D1117&height=4" width="100%" alt=""/>
-
 <a id="about"></a>
 
 # 🎓 About the Project
 
-<img align="right" width="310" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer coding"/>
-
-**Student Management System** is a Java-based console application designed to simplify the management of student information.
-
-The application allows users to register students, display existing records, update academic information and remove students through an interactive terminal menu.
-
-This project explores the core concepts of Java development through a practical application.
-
-### 🎯 Main Objectives
-
-- ☕ Strengthen Java fundamentals.
-- 🧠 Improve problem-solving skills.
-- 🧩 Practice object-oriented programming.
-- 📦 Explore Java Collections.
-- 🔍 Implement record searching.
-- ⚡ Perform CRUD operations.
-- 🏗️ Separate application responsibilities.
-- 🚀 Prepare for backend development.
-
-<br clear="both">
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=Every+Great+Developer+Starts+Somewhere.;Every+Bug+Teaches+Something+New.;Every+Commit+Makes+You+Better.;Keep+Learning.+Keep+Building." alt="Developer Journey"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Every+Great+Developer+Starts+Somewhere.;Every+Project+Teaches+Something+New." alt="Introduction"/>
 
 </div>
 
+**Student Management System** is a Java console application that allows users to manage student records through an interactive menu.
+
+The project demonstrates how object-oriented programming, dynamic collections, and layered architecture can work together to solve a practical data management problem.
+
+Users can register students, explore existing records, search using multiple conditions, update academic information, and remove students from the system.
+
+> 💡 The purpose of this project is to strengthen Java fundamentals while building a practical foundation for backend development.
+
+## 🎯 Project Goals
+
+- Master Java fundamentals.
+- Understand object-oriented programming.
+- Practice working with real application structures.
+- Implement complete CRUD functionality.
+- Explore Java Collections.
+- Understand application layers.
+- Improve algorithmic thinking.
+- Prepare for database and Spring Boot development.
+
 ---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,50:6C63FF,100:161B22&height=3" width="100%"/>
+
+</div>
 
 <a id="features"></a>
 
 # ✨ Features
 
+<div align="center">
+
 | Feature | Description | Status |
 |:---|:---|:---:|
-| 🟢 **Add Student** | Register a new student | ✅ |
-| 🔵 **View Students** | Display stored student records | ✅ |
-| 🔍 **Find Records** | Locate students using identifying information | ✅ |
-| 🟡 **Update Student** | Modify existing student information | ✅ |
-| 🔴 **Delete Student** | Remove a matching student record | ✅ |
-| 📚 **Course Management** | Store course information for each student | ✅ |
-| 🎓 **Graduation Year** | Track expected graduation years | ✅ |
-| 📊 **Grade Management** | Store student grades | ✅ |
-| 🏫 **Class Information** | Manage student class numbers | ✅ |
-| 💻 **Interactive Console** | Navigate through a terminal menu | ✅ |
-| 📦 **Dynamic Storage** | Manage records using ArrayList | ✅ |
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:161B22,50:243B55,100:161B22&height=110&text=CRUD%20OPERATIONS&fontSize=32&fontColor=58A6FF&animation=fadeIn" width="100%" alt="CRUD Operations"/>
-
-</div>
-
-## ⚡ CRUD Operations
-
-<div align="center">
-
-| 🟢 CREATE | 🔵 READ | 🟡 UPDATE | 🔴 DELETE |
-|:---:|:---:|:---:|:---:|
-| Add students | View students | Edit records | Remove students |
-| Create objects | Retrieve data | Modify fields | Remove objects |
-| `add()` | `get()` | Setters | `remove()` |
-
-</div>
-
-Each operation demonstrates how Java objects can be created, accessed, modified and removed from a dynamic collection.
-
----
-
-<a id="demo"></a>
-
-# 🎮 Application Demo
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=1800&pause=800&color=39FF88&background=0D1117&center=true&vCenter=true&width=850&height=75&lines=%24+java+Main;Initializing+Student+Management+System...;Loading+Student+Records...;System+Ready!;Waiting+for+User+Input...;Welcome+Developer!" alt="Animated Terminal Demo"/>
-
-</div>
-
-The following examples illustrate a typical console session.
-
-## 🖥️ Main Menu
-
-```text
-╔══════════════════════════════════════════════╗
-║          STUDENT MANAGEMENT SYSTEM           ║
-╠══════════════════════════════════════════════╣
-║                                              ║
-║      [1]  Add Student                        ║
-║      [2]  Show Students                      ║
-║      [3]  Update Student                     ║
-║      [4]  Delete Student                     ║
-║      [0]  Exit                               ║
-║                                              ║
-╚══════════════════════════════════════════════╝
-
-Enter your choice ➜ 1
-```
-
-<details>
-<summary><b>🟢 Click to explore — Add Student</b></summary>
-
-<br>
-
-```text
-========== ADD STUDENT ==========
-
-Enter Name             ➜ Xalid
-Enter Surname          ➜ Shikhverdiyev
-Enter Age              ➜ 20
-Enter Graduation Year  ➜ 2028
-Enter Grade            ➜ 95.5
-Enter Class Number     ➜ 101
-Enter Course           ➜ Java
-
-[ SUCCESS ] Student added successfully!
-```
-
-A new student object is created and added to the collection.
-
-</details>
-
-<details>
-<summary><b>🔵 Click to explore — View Students</b></summary>
-
-<br>
-
-```text
-========== STUDENT RECORDS ==========
-
-Name              : Xalid
-Surname           : Shikhverdiyev
-Age               : 20
-Graduation Year   : 2028
-Grade             : 95.5
-Class Number      : 101
-Course            : Java
-
--------------------------------------
-
-Name              : Aylin
-Surname           : Aliyeva
-Age               : 19
-Graduation Year   : 2029
-Grade             : 92.0
-Class Number      : 102
-Course            : Python
-
--------------------------------------
-
-Total Students    : 2
-```
-
-Student information can be displayed using a readable representation of each object.
-
-</details>
-
-<details>
-<summary><b>🟡 Click to explore — Update Student</b></summary>
-
-<br>
-
-```text
-========== UPDATE STUDENT ==========
-
-Enter Student Name     ➜ Xalid
-Enter Student Surname  ➜ Shikhverdiyev
-
-[ FOUND ] Matching student located.
-
-Previous Grade         : 95.5
-New Grade              ➜ 98.0
-
-Previous Course        : Java
-New Course             ➜ Backend
-
-[ SUCCESS ] Student information updated!
-```
-
-The matching student object is located and its information is modified.
-
-</details>
-
-<details>
-<summary><b>🔴 Click to explore — Delete Student</b></summary>
-
-<br>
-
-```text
-========== DELETE STUDENT ==========
-
-Enter Name    ➜ Xalid
-Enter Age     ➜ 20
-Enter Course  ➜ Backend
-
-Searching for a matching record...
-
-[ SUCCESS ] Student deleted successfully!
-```
-
-The application searches for a student using the supplied information and removes the matching record.
-
-</details>
-
-<br>
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2000&pause=700&color=00E676&center=true&vCenter=true&width=800&lines=Student+Created+Successfully!;Student+Record+Found!;Student+Updated+Successfully!;Student+Deleted+Successfully!;CRUD+Cycle+Completed!" alt="Animated CRUD Example"/>
+| 🟢 **Add Student** | Register new student information | ✅ |
+| 🔵 **Show Students** | Display all student records | ✅ |
+| 🟣 **Search Student** | Search using multiple conditions | ✅ |
+| 🔴 **Delete Student** | Remove matching student records | ✅ |
+| 🟡 **Update Student** | Modify existing information | ✅ |
+| 📦 **Dynamic Storage** | Manage objects using ArrayList | ✅ |
+| 🔤 **Case-Insensitive Search** | Ignore capitalization during matching | ✅ |
+| 🧩 **Layered Structure** | Separate application responsibilities | ✅ |
+| 📝 **Formatted Output** | Display readable student details | ✅ |
+| 🔄 **Interactive Menu** | Perform multiple operations | ✅ |
+| 🚪 **Exit System** | Terminate the current session | ✅ |
 
 </div>
 
@@ -272,19 +101,279 @@ The application searches for a student using the supplied information and remove
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,idea,git,github&theme=dark&perline=4" alt="Technology Stack"/>
+<img src="https://skillicons.dev/icons?i=java,idea,git,github&theme=dark" height="80" alt="Technology Stack"/>
 
 <br><br>
 
-| Technology | Purpose |
-|:---|:---|
-| ☕ **Java** | Core programming language |
-| 💻 **IntelliJ IDEA** | Development environment |
-| 📦 **ArrayList** | Dynamic data storage |
-| ⌨️ **Scanner** | Console input handling |
-| 🧩 **OOP** | Application design |
-| 🔧 **Git** | Version control |
-| 🐙 **GitHub** | Repository hosting |
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2000&pause=800&color=FBBF24&center=true&vCenter=true&width=700&lines=Java+Development;Object-Oriented+Programming;Java+Collections+Framework;Data+Access+Object+Pattern;Git+and+GitHub" alt="Technology animation"/>
+
+</div>
+
+| Technology | Usage |
+|---|---|
+| ☕ Java | Core application development |
+| 🧠 OOP | Object modeling and encapsulation |
+| 📚 Collections Framework | Managing student collections |
+| 📦 ArrayList | Dynamic data storage |
+| 🔁 Iterator | Removing elements during iteration |
+| ⌨️ Scanner | Reading user input |
+| 💡 IntelliJ IDEA | Development environment |
+| 🌱 Git | Version control |
+| 🐙 GitHub | Source code hosting |
+
+---
+
+<a id="demo"></a>
+
+# 🎮 Application Demo
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1800&pause=900&color=39FF88&background=0D1117&center=true&vCenter=true&width=850&height=90&lines=%24+java+-cp+out+Main;Initializing+Application...;Preparing+Student+Collection...;Loading+Main+Menu...;Ready+to+Manage+Students!" alt="Illustrated startup animation"/>
+
+</div>
+
+## 🖥️ Main Menu
+
+```console
+1. Add Student
+2. Show All Students
+3. Search Student
+4. Delete Student
+5. Update Student
+0. Exit
+```
+
+Choose an operation below to explore the application.
+
+<details open>
+<summary><b>🟢 LEVEL 01 — Register a Student</b></summary>
+
+<br>
+
+```console
+1
+
+Enter Name
+Xalid
+
+Enter Surname
+Shikhverdiyev
+
+Enter Age
+20
+
+Enter Grad Year
+2028
+
+Enter Grade
+95.5
+
+Enter Class No
+12
+
+Enter Course
+Java
+```
+
+A new student object is created and added to the collection.
+
+```java
+var student = new Student(
+        name,
+        surname,
+        age,
+        gradYear,
+        grade,
+        classNo,
+        course
+);
+
+studentService.addStudentInfo(student);
+```
+
+**Result:** The student is now available in the current session.
+
+</details>
+
+<details>
+<summary><b>🔵 LEVEL 02 — Explore Student Records</b></summary>
+
+<br>
+
+```console
+========== STUDENT INFO ==========
+Name: Xalid
+Surname: Shikhverdiyev
+Age: 20
+Graduation Year: 2028
+Grade: 95.5
+Class No: 12
+Course: Java
+==================================
+```
+
+If the collection is empty, the application displays the following message.
+
+```console
+Student list is empty!
+```
+
+</details>
+
+<details>
+<summary><b>🟣 LEVEL 03 — Find a Student</b></summary>
+
+<br>
+
+```console
+Enter Name
+xalid
+
+Enter Age
+20
+
+Enter Course
+java
+```
+
+### Search Result
+
+```console
+[========== STUDENT INFO ==========
+Name: Xalid
+Surname: Shikhverdiyev
+Age: 20
+Graduation Year: 2028
+Grade: 95.5
+Class No: 12
+Course: Java
+==================================]
+```
+
+The search supports case-insensitive matching.
+
+| Input | Stored Value | Match |
+|---|---|:---:|
+| XALID | Xalid | ✅ |
+| xalid | Xalid | ✅ |
+| JAVA | Java | ✅ |
+| java | Java | ✅ |
+| Python | Java | ❌ |
+
+</details>
+
+<details>
+<summary><b>🔴 LEVEL 04 — Delete a Student</b></summary>
+
+<br>
+
+```console
+Enter Name
+Xalid
+
+Enter Age
+20
+
+Enter Course
+Java
+```
+
+Successful deletion returns:
+
+```console
+true
+```
+
+An unsuccessful deletion returns:
+
+```console
+false
+```
+
+The application removes the first matching student using an iterator.
+
+</details>
+
+<details>
+<summary><b>🟡 LEVEL 05 — Update Student Information</b></summary>
+
+<br>
+
+Find the existing student using their name, surname, and age.
+
+```console
+Enter Name for Search
+Xalid
+
+Enter Surname For Search
+Shikhverdiyev
+
+Enter Age For Search
+20
+```
+
+Enter the replacement information.
+
+```console
+Enter Updated Name
+Xalid
+
+Enter Updated Surname
+Shikhverdiyev
+
+Enter Updated Age
+21
+
+Enter Updated GradYear
+2028
+
+Enter Updated Grade
+99.5
+
+Enter Updated Class No
+12
+
+Enter Updated Course
+SpringBoot
+```
+
+### Updated Record
+
+```console
+========== STUDENT INFO ==========
+Name: Xalid
+Surname: Shikhverdiyev
+Age: 21
+Graduation Year: 2028
+Grade: 99.5
+Class No: 12
+Course: SpringBoot
+==================================
+```
+
+</details>
+
+<details>
+<summary><b>⚪ FINAL LEVEL — Exit Application</b></summary>
+
+<br>
+
+```console
+0
+
+Program terminated!
+```
+
+The current application session ends.
+
+</details>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2000&pause=800&color=64FFDA&center=true&vCenter=true&width=750&lines=Achievement+Unlocked!;Complete+CRUD+Operations;Next+Mission%3A+Explore+the+Architecture" alt="Achievement animation"/>
 
 </div>
 
@@ -294,85 +383,73 @@ The application searches for a student using the supplied information and remove
 
 # 🏗️ System Architecture
 
-The application can be understood through three main responsibilities — console interaction, student management and data representation.
+The project separates user interaction, business logic, data access, and student representation.
 
 ```mermaid
 flowchart TD
-    A["👤 User"] --> B["💻 Console Menu"]
-    B --> C["⚙️ Student Service"]
+    A["👤 User"] --> B["🖥️ Main.java"]
+    B --> C["⚙️ StudentService"]
+    C --> D["📦 StudentDao"]
+    D --> E["🗄️ ArrayList"]
+    B -.-> F["🎓 Student Model"]
+    C -.-> F
+    D -.-> F
 
-    C --> D["🟢 Add Student"]
-    C --> E["🔵 View Students"]
-    C --> F["🟡 Update Student"]
-    C --> G["🔴 Delete Student"]
-
-    D --> H["📦 ArrayList of Students"]
-    E --> H
-    F --> H
-    G --> H
-
-    H --> I["🎓 Student Model"]
-
-    style A fill:#7C3AED,color:#fff,stroke:#A78BFA
-    style B fill:#2563EB,color:#fff,stroke:#60A5FA
-    style C fill:#0891B2,color:#fff,stroke:#22D3EE
-    style D fill:#15803D,color:#fff,stroke:#4ADE80
-    style E fill:#1D4ED8,color:#fff,stroke:#60A5FA
-    style F fill:#A16207,color:#fff,stroke:#FACC15
-    style G fill:#B91C1C,color:#fff,stroke:#F87171
-    style H fill:#4338CA,color:#fff,stroke:#818CF8
-    style I fill:#9333EA,color:#fff,stroke:#C084FC
+    style A fill:#0D1117,stroke:#00D9FF,color:#FFFFFF
+    style B fill:#1E3A5F,stroke:#38BDF8,color:#FFFFFF
+    style C fill:#4C1D95,stroke:#A78BFA,color:#FFFFFF
+    style D fill:#064E3B,stroke:#34D399,color:#FFFFFF
+    style E fill:#78350F,stroke:#FBBF24,color:#FFFFFF
+    style F fill:#831843,stroke:#F472B6,color:#FFFFFF
 ```
 
-## 📂 Application Responsibilities
+## 🧩 Application Layers
 
-| Component | Responsibility |
-|:---|:---|
-| `Main` | Application entry point, menu navigation and user input |
-| `Student` | Represents an individual student and academic information |
-| `StudentService` | Handles student management operations |
-| `ArrayList<Student>` | Stores student objects during execution |
-
-## 🔄 Application Workflow
-
-```mermaid
-sequenceDiagram
-    actor User
-    participant Main
-    participant Service as StudentService
-    participant List as ArrayList
-
-    User->>Main: Select Add Student
-    Main->>User: Request student information
-    User->>Main: Enter student details
-    Main->>Service: Submit student data
-    Service->>List: Add student object
-    List-->>Service: Return result
-    Service-->>Main: Return operation result
-    Main-->>User: Display result
-```
+| Layer | Class | Responsibility |
+|---|---|---|
+| 🖥️ Presentation | `Main` | Console interaction and navigation |
+| ⚙️ Business Logic | `StudentService` | Search, update, and deletion |
+| 📦 Data Access | `StudentDao` | Collection management |
+| 🎓 Model | `Student` | Student information |
 
 ---
 
-# 🎓 Student Data Model
+# 📂 Project Structure
 
-Each student is represented by a Java object containing personal and academic information.
+```text
+Student-Management-System/
+│
+├── src/
+│   │
+│   ├── dao/
+│   │   └── StudentDao.java
+│   │
+│   ├── model/
+│   │   └── Student.java
+│   │
+│   ├── service/
+│   │   └── StudentService.java
+│   │
+│   └── Main.java
+│
+├── .gitignore
+├── download.gif
+├── StudentManagementSystem.iml
+└── README.md
+```
 
-<div align="center">
+## 🔗 Explore the Code
 
-| Field | Java Type | Example |
-|:---|:---:|:---|
-| 👤 `name` | `String` | Xalid |
-| 👤 `surname` | `String` | Shikhverdiyev |
-| 🎂 `age` | `Integer` | 20 |
-| 🎓 `gradYear` | `Integer` | 2028 |
-| 📊 `grade` | `Double` | 95.5 |
-| 🏫 `classNo` | `Integer` | 101 |
-| 📚 `course` | `String` | Java |
+| File | Purpose |
+|---|---|
+| [🎓 Student.java](src/model/Student.java) | Student model |
+| [⚙️ StudentService.java](src/service/StudentService.java) | Business logic |
+| [📦 StudentDao.java](src/dao/StudentDao.java) | Data storage |
+| [🚀 Main.java](src/Main.java) | Application entry point |
 
-</div>
+---
 
-## 🧬 Class Diagram
+# 🎓 Student Model
 
 ```mermaid
 classDiagram
@@ -385,532 +462,422 @@ classDiagram
         -Integer classNo
         -String course
         +getName() String
-        +setName(String name) void
         +getSurname() String
-        +setSurname(String surname) void
         +getAge() Integer
-        +setAge(Integer age) void
         +getGrade() Double
-        +setGrade(Double grade) void
         +getCourse() String
-        +setCourse(String course) void
+        +toString() String
     }
 
     class StudentService {
-        +addStudent()
-        +showStudents()
-        +updateStudent()
-        +deleteStudent()
+        +addStudentInfo(Student)
+        +getAllStudent() List
+        +searchStudent() List
+        +deleteStudent() boolean
+        +updateStudent() Student
     }
 
-    class Main {
-        +main()
+    class StudentDao {
+        -List~Student~ students
+        +addStudentInfo(Student)
+        +getAllStudent() List
     }
 
-    Main ..> StudentService : calls
-    StudentService --> Student : manages
+    StudentService --> StudentDao : uses
+    StudentDao o-- Student : stores
+    StudentService --> Student : processes
 ```
 
-The diagram summarizes the main responsibilities and relationships between components.
+## 📊 Student Properties
+
+| Property | Type | Example |
+|---|---|---|
+| `name` | String | Xalid |
+| `surname` | String | Shikhverdiyev |
+| `age` | Integer | 20 |
+| `gradYear` | Integer | 2028 |
+| `grade` | Double | 95.5 |
+| `classNo` | Integer | 12 |
+| `course` | String | Java |
 
 ---
 
-# 💻 Code Examples
+# 🧠 Behind the Code
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2200&pause=700&color=F89820&center=true&vCenter=true&width=850&lines=public+class+Student+%7B;private+String+name%3B;private+Integer+age%3B;private+Double+grade%3B;Welcome+to+Object-Oriented+Programming!" alt="Java Code Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2200&pause=800&color=F472B6&background=0D1117&center=true&vCenter=true&width=850&height=75&lines=public+class+Student+%7B+%7D;List%3CStudent%3E+students+%3D+new+ArrayList%3C%3E%28%29%3B;students.add%28student%29%3B;System.out.println%28student%29%3B" alt="Animated Java code"/>
 
 </div>
 
-The following simplified examples demonstrate the Java concepts behind the project.
-
-## 01. Creating a Student Model
+## 🔐 Encapsulation
 
 ```java
-package model;
+private String name;
+private String surname;
+private Integer age;
+private Integer gradYear;
+private Double grade;
+private Integer classNo;
+private String course;
+```
 
-public class Student {
+Student properties are accessed through public getters and setters.
 
-    private String name;
-    private String surname;
-    private Integer age;
-    private Integer gradYear;
-    private Double grade;
-    private Integer classNo;
-    private String course;
+```java
+public String getName() {
+    return name;
+}
 
-    public Student(String name,
-                   String surname,
-                   Integer age,
-                   Integer gradYear,
-                   Double grade,
-                   Integer classNo,
-                   String course) {
+public void setName(String name) {
+    this.name = name;
+}
+```
 
-        this.name = name;
-        this.surname = surname;
-        this.age = age;
-        this.gradYear = gradYear;
-        this.grade = grade;
-        this.classNo = classNo;
-        this.course = course;
+## 📦 Dynamic Data Storage
+
+```java
+private List<Student> students = new ArrayList<>();
+```
+
+The collection grows as new students are registered.
+
+```java
+public void addStudentInfo(Student student) {
+    students.add(student);
+}
+```
+
+## 🔍 Search Algorithm
+
+```java
+public List<Student> searchStudent(
+        String name,
+        Integer age,
+        String course
+) {
+    var st = getAllStudent();
+
+    List<Student> newList = new ArrayList<>();
+
+    for (Student student : st) {
+        if (student.getName().equalsIgnoreCase(name)
+                && student.getAge().equals(age)
+                && student.getCourse().equalsIgnoreCase(course)) {
+
+            newList.add(student);
+        }
     }
+
+    return newList;
 }
 ```
 
-## 02. Creating an Object
+## 🗑️ Iterator-Based Deletion
 
 ```java
-Student student = new Student(
-        "Xalid",
-        "Shikhverdiyev",
-        20,
-        2028,
-        95.5,
-        101,
-        "Java"
-);
-```
+public boolean deleteStudent(
+        String name,
+        Integer age,
+        String course
+) {
+    var st = getAllStudent();
 
-## 03. Working with ArrayList
+    Iterator<Student> iterator = st.iterator();
 
-```java
-List<Student> students = new ArrayList<>();
+    while (iterator.hasNext()) {
+        Student student = iterator.next();
 
-students.add(student);
+        if (student.getName().equalsIgnoreCase(name)
+                && student.getAge().equals(age)
+                && student.getCourse().equalsIgnoreCase(course)) {
 
-System.out.println(students);
-```
-
-## 04. Searching for Students
-
-```java
-for (Student student : students) {
-
-    if (student.getName().equalsIgnoreCase("Xalid")) {
-
-        System.out.println(student);
+            iterator.remove();
+            return true;
+        }
     }
+
+    return false;
 }
 ```
 
-## 05. Updating Student Information
+## 📝 Method Overriding
 
-```java
-for (Student student : students) {
+The `toString()` method makes student records readable in the console.
 
-    if (student.getName().equalsIgnoreCase("Xalid")
-            && student.getSurname()
-                      .equalsIgnoreCase("Shikhverdiyev")) {
+### Before
 
-        student.setGrade(98.0);
-        student.setCourse("Backend");
-
-        break;
-    }
-}
-```
-
-## 06. Deleting a Student
-
-```java
-Iterator<Student> iterator = students.iterator();
-
-while (iterator.hasNext()) {
-
-    Student student = iterator.next();
-
-    if (student.getName().equalsIgnoreCase("Xalid")
-            && Objects.equals(student.getAge(), 20)
-            && student.getCourse().equalsIgnoreCase("Backend")) {
-
-        iterator.remove();
-        break;
-    }
-}
-```
-
-## 07. Displaying Readable Objects
-
-Overriding `toString()` makes student records easier to understand when printed in the console.
-
-```java
-@Override
-public String toString() {
-    return "Student{" +
-            "name='" + name + '\'' +
-            ", surname='" + surname + '\'' +
-            ", age=" + age +
-            ", gradYear=" + gradYear +
-            ", grade=" + grade +
-            ", classNo=" + classNo +
-            ", course='" + course + '\'' +
-            '}';
-}
-```
-
-<details>
-<summary><b>🤔 What happens without overriding toString()?</b></summary>
-
-<br>
-
-The default object representation may look like this.
-
-```text
+```console
 model.Student@378fd1ac
 ```
 
-After overriding `toString()`, the output becomes more meaningful.
+### After
 
-```text
-Student{name='Xalid', surname='Shikhverdiyev', age=20,
-gradYear=2028, grade=95.5, classNo=101, course='Java'}
+```console
+========== STUDENT INFO ==========
+Name: Xalid
+Surname: Shikhverdiyev
+Age: 20
+Graduation Year: 2028
+Grade: 95.5
+Class No: 12
+Course: Java
+==================================
 ```
 
-This makes debugging and displaying records much easier.
-
-</details>
-
 ---
 
-# 🧠 Java Concepts Explored
+# ⚡ Algorithm Performance
 
-<img align="right" width="300" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Programming Animation"/>
+| Operation | Time Complexity |
+|---|:---:|
+| 🟢 Add Student | O(1) amortized |
+| 🔵 Display Students | O(n) |
+| 🟣 Search Student | O(n) |
+| 🟡 Update Student | O(n) |
+| 🔴 Delete Student | O(n) |
+| 📦 Indexed Access | O(1) |
 
-### ☕ Java Fundamentals
-
-- Variables and data types
-- Arithmetic and logical operators
-- Conditional statements
-- Switch statements
-- Loops
-- Methods
-- Constructors
-- User input
-
-### 🧩 Object-Oriented Programming
-
-- Classes and objects
-- Encapsulation
-- Private fields
-- Getters and setters
-- Object initialization
-- Method overriding
-- Object references
-- Separation of responsibilities
-
-<br clear="both">
-
-### 📦 Java Collections Framework
-
-- `List`
-- `ArrayList`
-- Generic types
-- Dynamic storage
-- Collection iteration
-- Object searching
-- Element removal
-- Record modification
-
-### 🔤 String Operations
-
-- `equals()`
-- `equalsIgnoreCase()`
-- `toString()`
-
----
-
-# 📊 Algorithm Complexity
-
-The table describes typical time complexity for an `ArrayList`-based implementation with linear record searching.
-
-| Operation | Time Complexity | Explanation |
-|:---|:---:|:---|
-| Add Student | 🟢 O(1)* | Append a new object |
-| Access by Index | 🟢 O(1) | Direct index access |
-| Display All | 🟡 O(n) | Visit every student |
-| Search Student | 🟡 O(n) | Compare records sequentially |
-| Update by Search | 🟡 O(n) | Locate and modify a record |
-| Delete by Search | 🟡 O(n) | Locate a record and shift elements |
-| Storage | 🔵 O(n) | Store all student objects |
-
-\* Adding an element has amortized constant time complexity.
+The current implementation uses linear searching over an ArrayList.
 
 ---
 
 <a id="installation"></a>
 
-# 🚀 Getting Started
+# 🚀 Installation
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=1800&pause=700&color=58A6FF&center=true&vCenter=true&width=850&lines=Clone+the+Repository;Open+IntelliJ+IDEA;Run+the+Application;Start+Managing+Students!" alt="Installation Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2000&pause=800&color=39FF88&background=0D1117&center=true&vCenter=true&width=850&height=85&lines=%24+git+clone+Student-Management-System;%24+cd+Student-Management-System;%24+javac+-d+out+-sourcepath+src+src%2FMain.java;%24+java+-cp+out+Main;Ready+to+Start!" alt="Installation animation"/>
 
 </div>
 
-## 📋 Prerequisites
+## Prerequisites
 
-Make sure you have the following tools installed.
+| Requirement | Download |
+|---|---|
+| Java JDK 25+ | [Download Java](https://jdk.java.net/) |
+| IntelliJ IDEA | [Download IntelliJ IDEA](https://www.jetbrains.com/idea/download/) |
+| Git | [Download Git](https://git-scm.com/downloads) |
 
-| Tool | Recommendation | Download |
-|:---|:---|:---:|
-| ☕ Java JDK | JDK 25 | [Download](https://www.oracle.com/java/technologies/downloads/) |
-| 💻 IntelliJ IDEA | Java-compatible version | [Download](https://www.jetbrains.com/idea/download/) |
-| 🔧 Git | Recent version | [Download](https://git-scm.com/downloads) |
-
-## 1️⃣ Clone the Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/XalidShikhverdiyev/Student-Management-System.git
 ```
 
-## 2️⃣ Navigate to the Project
+### 2. Navigate to the project
 
 ```bash
 cd Student-Management-System
 ```
 
-## 3️⃣ Verify Java Installation
+### 3. Compile
 
 ```bash
-java --version
+javac -d out -sourcepath src src/Main.java
 ```
+
+### 4. Run
 
 ```bash
-javac --version
+java -cp out Main
 ```
 
-## 4️⃣ Open in IntelliJ IDEA
+<details>
+<summary><b>💡 Run with IntelliJ IDEA</b></summary>
 
-1. Launch IntelliJ IDEA.
-2. Select **File → Open**.
-3. Choose the cloned project directory.
-4. Configure the Project SDK.
-5. Locate `Main.java`.
+<br>
+
+1. Open IntelliJ IDEA.
+2. Select File → Open.
+3. Choose the project directory.
+4. Configure JDK 25 or newer.
+5. Open `src/Main.java`.
 6. Click the green Run button.
+7. Enjoy the application!
 
-## 5️⃣ Start Managing Students
+</details>
+
+---
+
+# 🧪 Try It Yourself
+
+<details>
+<summary><b>🎮 Start a sample student management session</b></summary>
+
+<br>
+
+Copy the following input into the running application.
 
 ```text
-Application started...
-
-Choose an operation and begin!
+1 Xalid Shikhverdiyev 20 2028 95 12 Java
+1 Leyla Aliyeva 19 2029 91 11 Python
+1 Murad Hasanov 21 2027 88 14 Kotlin
+1 Aysel Mammadova 20 2028 97 12 Java
+1 Orkhan Karimov 22 2027 89 15 JavaScript
+2
+3 Xalid 20 Java
+5 Xalid Shikhverdiyev 20 Xalid Shikhverdiyev 21 2028 99 12 SpringBoot
+4 Leyla 19 Python
+2
+0
 ```
 
-> [!TIP]
-> Start by adding a few fictional student records. Then try displaying, updating and deleting them during the same session.
+### Mission Objectives
+
+- [x] Register five students.
+- [x] Display all records.
+- [x] Search for a student.
+- [x] Update academic information.
+- [x] Delete a student.
+- [x] Display the remaining records.
+- [x] Exit the application.
+
+</details>
+
+---
+
+# ⚠️ Current Limitations
 
 > [!NOTE]
-> In-memory collections store data during application execution. Persistent database storage is included in the future roadmap.
+> Student records are stored in memory and are cleared when the application exits.
 
----
-
-# 🧪 Testing Scenarios
-
-Try the following scenarios to explore the application.
-
-| ID | Scenario | Expected Result |
-|:---:|:---|:---|
-| TC-01 | Add a valid student | Student is stored |
-| TC-02 | Display existing records | Student information appears |
-| TC-03 | Update an existing student | Information changes |
-| TC-04 | Delete an existing student | Matching record is removed |
-| TC-05 | Search for an unknown student | No matching record is modified |
-| TC-06 | Display an empty collection | No student records appear |
-| TC-07 | Add multiple students | Multiple objects are stored |
-| TC-08 | Update one of several students | Other records remain unchanged |
-| TC-09 | Delete a missing student | Existing records remain unchanged |
-| TC-10 | Restart the application | In-memory records are cleared |
-
-These scenarios provide a manual testing checklist.
-
----
-
-# 🎮 Developer Challenge
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=FFD700&center=true&vCenter=true&width=800&lines=CHALLENGE+UNLOCKED!;Can+You+Improve+This+Project%3F;Choose+Your+Difficulty...;Ready+Player+One%3F" alt="Developer Challenge"/>
-
-</div>
-
-Want to practice Java using this project?
-
-Choose a difficulty level and start coding.
-
-<details>
-<summary><b>🟢 LEVEL 01 — Beginner</b></summary>
-
-<br>
-
-- [ ] Count the total number of students.
-- [ ] Find the oldest student.
-- [ ] Find the youngest student.
-- [ ] Display students with grades above 90.
-- [ ] Calculate the average grade.
-- [ ] Search students by surname.
-- [ ] Display students from a specific course.
-
-**Reward — 100 XP**
-
-</details>
-
-<details>
-<summary><b>🟡 LEVEL 02 — Intermediate</b></summary>
-
-<br>
-
-- [ ] Implement unique student IDs.
-- [ ] Prevent duplicate registrations.
-- [ ] Sort students by grade.
-- [ ] Sort students alphabetically.
-- [ ] Implement custom exceptions.
-- [ ] Validate student information.
-- [ ] Add multiple search filters.
-- [ ] Export student records to CSV.
-
-**Reward — 250 XP**
-
-</details>
-
-<details>
-<summary><b>🔴 LEVEL 03 — Advanced</b></summary>
-
-<br>
-
-- [ ] Connect the application to PostgreSQL.
-- [ ] Implement JDBC operations.
-- [ ] Introduce the repository pattern.
-- [ ] Write JUnit tests.
-- [ ] Implement pagination.
-- [ ] Add transaction management.
-- [ ] Create academic statistics reports.
-
-**Reward — 500 XP**
-
-</details>
-
-<details>
-<summary><b>🟣 LEVEL 04 — Backend Developer</b></summary>
-
-<br>
-
-- [ ] Migrate the application to Spring Boot.
-- [ ] Create REST API endpoints.
-- [ ] Implement Spring Data JPA.
-- [ ] Configure PostgreSQL.
-- [ ] Implement role-based authorization.
-- [ ] Add API documentation.
-- [ ] Containerize the application using Docker.
-- [ ] Deploy the backend application.
-
-**Reward — 1000 XP**
-
-</details>
+- Database integration is planned.
+- Duplicate records are currently allowed.
+- Students have no unique identification number.
+- Numeric input validation is limited.
+- Multi-word text input requires further improvements.
+- Authentication is planned for a future version.
 
 ---
 
 <a id="roadmap"></a>
 
-# 🗺️ Project Roadmap
+# 🗺️ Development Roadmap
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:161B22,50:312E81,100:161B22&height=110&text=THE%20JOURNEY%20CONTINUES&fontSize=28&fontColor=C4B5FD&animation=fadeIn" width="100%" alt="Roadmap"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2300&pause=900&color=FBBF24&center=true&vCenter=true&width=850&lines=The+Adventure+Continues...;From+Java+to+Spring+Boot;From+ArrayList+to+PostgreSQL;From+Console+to+Full+Stack;One+Commit+at+a+Time." alt="Roadmap Animation"/>
 
 </div>
 
-## ✅ Phase 1 — Core Java
+## 🟢 Stage 01 — Java Fundamentals
 
-- [x] Student model
-- [x] Constructors
+- [x] Student Model
 - [x] Encapsulation
-- [x] Getters and setters
-- [x] Console interaction
-- [x] ArrayList integration
-- [x] CRUD operations
-- [x] Student service
+- [x] Constructors
+- [x] Getters and Setters
+- [x] Method Overriding
+- [x] ArrayList
+- [x] CRUD Operations
+- [x] Searching
+- [x] Iterator
+- [x] Interactive Menu
+- [x] DAO and Service Layers
 
-## 🛠️ Phase 2 — Application Improvements
+## 🔵 Stage 02 — Advanced Java
 
-- [ ] Unique student identifiers
-- [ ] Advanced input validation
-- [ ] Custom exceptions
-- [ ] Duplicate record prevention
-- [ ] Advanced searching
-- [ ] Sorting and filtering
-- [ ] Student statistics
-- [ ] File-based persistence
+- [ ] Student ID Generation
+- [ ] Exception Handling
+- [ ] Input Validation
+- [ ] Java Stream API
+- [ ] Lambda Expressions
+- [ ] Sorting and Filtering
+- [ ] Duplicate Prevention
+- [ ] Academic Statistics
+- [ ] File Persistence
+- [ ] JUnit Testing
 
-## 🗄️ Phase 3 — Database Integration
+## 🟣 Stage 03 — Database Development
 
-- [ ] PostgreSQL database
-- [ ] JDBC connection
-- [ ] Repository interfaces
-- [ ] SQL CRUD operations
-- [ ] Transaction management
-- [ ] Database migrations
+- [ ] PostgreSQL
+- [ ] JDBC
+- [ ] SQL CRUD Operations
+- [ ] Prepared Statements
+- [ ] Database Relationships
+- [ ] Transaction Management
 
-## 🌐 Phase 4 — Backend Development
+## 🟠 Stage 04 — Spring Boot
 
-- [ ] Spring Boot
 - [ ] REST API
 - [ ] Spring Data JPA
 - [ ] Hibernate
+- [ ] DTO Implementation
+- [ ] Bean Validation
+- [ ] Spring Security
+- [ ] JWT Authentication
+- [ ] Swagger Documentation
+
+## 🔴 Stage 05 — Full Stack
+
+- [ ] React Frontend
+- [ ] Student Dashboard
+- [ ] Administrator Dashboard
 - [ ] Authentication
-- [ ] Role-based authorization
-- [ ] Swagger / OpenAPI
-- [ ] Unit and integration tests
-
-## 🚀 Phase 5 — Deployment
-
+- [ ] Attendance Management
+- [ ] Course Management
+- [ ] Academic Charts
 - [ ] Docker
-- [ ] Docker Compose
-- [ ] GitHub Actions
-- [ ] CI/CD pipeline
-- [ ] Cloud deployment
-- [ ] Application monitoring
-
-<br>
-
-<div align="center">
-
-### 🔮 Future Technology Stack
-
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,maven,docker,postman,githubactions,linux&theme=dark&perline=9" alt="Future Technology Stack"/>
-
-</div>
+- [ ] CI/CD
+- [ ] Cloud Deployment
 
 ---
 
-# 🌱 Learning Journey
-
-```mermaid
-flowchart TD
-    A["☕ Java Fundamentals"] --> B["🧩 Object-Oriented Programming"]
-    B --> C["📦 Collections Framework"]
-    C --> D["🎓 Student Management System"]
-    D --> E["🗄️ SQL and JDBC"]
-    E --> F["🍃 Spring Boot"]
-    F --> G["🌐 REST APIs"]
-    G --> H["🐳 Docker and Deployment"]
-    H --> I["🚀 Backend Development"]
-
-    style A fill:#B45309,color:#fff
-    style B fill:#2563EB,color:#fff
-    style C fill:#7C3AED,color:#fff
-    style D fill:#059669,color:#fff,stroke:#34D399,stroke-width:4px
-    style E fill:#334155,color:#fff
-    style F fill:#334155,color:#fff
-    style G fill:#334155,color:#fff
-    style H fill:#334155,color:#fff
-    style I fill:#334155,color:#fff
-```
+# 🌐 Future Technology Stack
 
 <div align="center">
 
-**📍 Current milestone — Student Management System**
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,react,typescript,docker,githubactions&theme=dark&perline=8" alt="Future Technology Stack"/>
+
+</div>
+
+```mermaid
+flowchart TD
+    A["🌐 React Frontend"] --> B["🔐 Spring Security"]
+    B --> C["🚀 REST Controller"]
+    C --> D["📦 DTO and Validation"]
+    D --> E["⚙️ Service Layer"]
+    E --> F["🗂️ Spring Data JPA"]
+    F --> G["🔄 Hibernate"]
+    G --> H[("🐘 PostgreSQL")]
+
+    style A fill:#164E63,stroke:#22D3EE,color:#FFFFFF
+    style B fill:#7F1D1D,stroke:#F87171,color:#FFFFFF
+    style C fill:#14532D,stroke:#4ADE80,color:#FFFFFF
+    style D fill:#78350F,stroke:#FBBF24,color:#FFFFFF
+    style E fill:#4C1D95,stroke:#A78BFA,color:#FFFFFF
+    style F fill:#064E3B,stroke:#34D399,color:#FFFFFF
+    style G fill:#713F12,stroke:#FACC15,color:#FFFFFF
+    style H fill:#1E3A8A,stroke:#60A5FA,color:#FFFFFF
+```
+
+---
+
+# 🏆 Developer Achievements
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/☕_Java-Fundamentals-ED8B00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🧠_OOP-Practiced-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/📦_Collections-Implemented-00C896?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/⚡_CRUD-Completed-00B4D8?style=for-the-badge"/>
+
+<br><br>
+
+| Achievement | Progress |
+|---|:---:|
+| ☕ Java Fundamentals | 🏆 Unlocked |
+| 🧩 Object-Oriented Programming | 🏆 Unlocked |
+| 📦 Collections Framework | 🏆 Unlocked |
+| 🔄 CRUD Operations | 🏆 Unlocked |
+| 🔍 Search Algorithms | 🏆 Unlocked |
+| 🏗️ Layered Architecture | 🏆 Unlocked |
+| 🗄️ Database Integration | 🔒 Upcoming |
+| 🍃 Spring Boot | 🔒 Upcoming |
+| 🌐 Full Stack Development | 🔒 Upcoming |
+
+*Project milestones represented as game-inspired achievements.*
 
 </div>
 
@@ -918,101 +885,22 @@ flowchart TD
 
 # 🤝 Contributing
 
-Contributions, suggestions and improvements are welcome.
-
-### How to Contribute
-
-**1. Fork the repository.**
-
-**2. Create a feature branch.**
+Contributions and suggestions are welcome!
 
 ```bash
-git switch -c feature/student-search
+git checkout -b feature/new-feature
 ```
-
-**3. Make your improvements.**
-
-**4. Commit your changes.**
 
 ```bash
 git add .
-git commit -m "Add advanced student search"
+git commit -m "Add new feature"
 ```
-
-**5. Push your branch.**
 
 ```bash
-git push -u origin feature/student-search
+git push -u origin feature/new-feature
 ```
 
-**6. Open a Pull Request.**
-
-<div align="center">
-
-<a href="https://github.com/XalidShikhverdiyev/Student-Management-System/issues">
-<img src="https://img.shields.io/badge/Report_a_Bug-FF4757?style=for-the-badge&logo=github&logoColor=white" alt="Report a Bug"/>
-</a>
-
-<a href="https://github.com/XalidShikhverdiyev/Student-Management-System/issues/new">
-<img src="https://img.shields.io/badge/Request_a_Feature-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Request a Feature"/>
-</a>
-
-<a href="https://github.com/XalidShikhverdiyev/Student-Management-System/pulls">
-<img src="https://img.shields.io/badge/Pull_Requests-00B894?style=for-the-badge&logo=github&logoColor=white" alt="Pull Requests"/>
-</a>
-
-</div>
-
----
-
-# ❓ Frequently Asked Questions
-
-<details>
-<summary><b>☕ Why was Java chosen for this project?</b></summary>
-
-<br>
-
-Java provides a strong foundation for learning object-oriented programming, collections, application architecture and backend development.
-
-</details>
-
-<details>
-<summary><b>🗄️ Does this application use a database?</b></summary>
-
-<br>
-
-The current design uses an in-memory ArrayList to store student objects. PostgreSQL integration is planned as a future improvement.
-
-</details>
-
-<details>
-<summary><b>💾 Will student records remain after restarting?</b></summary>
-
-<br>
-
-Data stored exclusively in memory is cleared when the application terminates.
-
-File storage and database persistence are planned improvements.
-
-</details>
-
-<details>
-<summary><b>🚀 Can I use this project to learn Java?</b></summary>
-
-<br>
-
-Absolutely! The project provides practical examples of classes, objects, encapsulation, collections, loops, searching and CRUD operations.
-
-</details>
-
-<details>
-<summary><b>🌐 Will there be a web version?</b></summary>
-
-<br>
-
-A possible future direction is a Spring Boot REST API connected to PostgreSQL, followed by a web-based student management interface.
-
-</details>
+Open a Pull Request and describe your improvements.
 
 ---
 
@@ -1023,34 +911,26 @@ A possible future direction is a Spring Boot REST API connected to PostgreSQL, f
 <div align="center">
 
 <a href="https://github.com/XalidShikhverdiyev">
-<img src="https://github.com/XalidShikhverdiyev.png?size=200" width="140" alt="Xalid Shikhverdiyev"/>
+  <img src="https://github.com/XalidShikhverdiyev.png?size=200" width="150" alt="Xalid Shikhverdiyev"/>
 </a>
 
 ## Xalid Shikhverdiyev
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=800&lines=Java+Developer;Aspiring+Backend+Engineer;Object-Oriented+Programming+Enthusiast;Learning+Something+New+Every+Day;Building+My+Future+One+Commit+at+a+Time" alt="Author Introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=64FFDA&center=true&vCenter=true&width=800&lines=Java+Developer;Backend+Development+Enthusiast;Computer+Programming+Student;Exploring+Software+Engineering;Building+Projects+and+Solving+Problems;Always+Learning+Something+New..." alt="Author"/>
 
 <br>
 
+<img src="https://skillicons.dev/icons?i=java,cs,html,css,js,git,github,idea,vscode&theme=dark&perline=9"/>
+
+<br><br>
+
 <a href="https://github.com/XalidShikhverdiyev">
-<img src="https://img.shields.io/badge/GitHub-XalidShikhverdiyev-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  <img src="https://img.shields.io/badge/GitHub-XalidShikhverdiyev-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://github.com/XalidShikhverdiyev?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_My_Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="My Projects"/>
+  <img src="https://img.shields.io/badge/Explore-My%20Projects-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br><br>
-
-### 🧰 Tools I Work With
-
-<img src="https://skillicons.dev/icons?i=java,cs,idea,visualstudio,git,github&theme=dark" alt="Developer Tools"/>
-
-<br><br>
-
-### 🎯 Currently Exploring
-
-<img src="https://skillicons.dev/icons?i=spring,postgres,docker,maven&theme=dark" alt="Learning Technologies"/>
 
 </div>
 
@@ -1060,43 +940,34 @@ A possible future direction is a Spring Boot REST API connected to PostgreSQL, f
 
 <div align="center">
 
-If you found this project useful, consider giving it a star!
-
-Every star encourages me to keep learning, building and sharing new projects.
+**If you enjoyed exploring this project, consider leaving a star!**
 
 <br>
 
-<a href="https://github.com/XalidShikhverdiyev/Student-Management-System">
-<img src="https://img.shields.io/badge/⭐_Star_This_Repository-FFD700?style=for-the-badge&logo=github&logoColor=black" alt="Star Repository"/>
+<a href="https://github.com/XalidShikhverdiyev/Student-Management-System/stargazers">
+  <img src="https://img.shields.io/badge/⭐%20Star%20Repository-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 <a href="https://github.com/XalidShikhverdiyev/Student-Management-System/fork">
-<img src="https://img.shields.io/badge/🍴_Fork_This_Project-00B894?style=for-the-badge&logo=github&logoColor=white" alt="Fork Repository"/>
+  <img src="https://img.shields.io/badge/Fork%20Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<a href="https://github.com/XalidShikhverdiyev/Student-Management-System/issues">
+  <img src="https://img.shields.io/badge/Report%20Issue-FF4757?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=64FFDA&center=true&vCenter=true&width=900&lines=Thank+You+for+Visiting!;Keep+Coding.;Keep+Learning.;Keep+Building.;See+You+in+the+Next+Project!" alt="Thank You Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=A78BFA&center=true&vCenter=true&width=850&lines=Mission+Completed!;Thank+You+for+Visiting!;Every+Expert+Was+Once+a+Beginner.;Keep+Learning.+Keep+Coding.;See+You+in+My+Next+Project!" alt="Ending Animation"/>
 
 <br><br>
 
 ### ☕ Eat. Sleep. Code. Repeat.
 
-```java
-while (alive) {
-    learn();
-    code();
-    debug();
-    improve();
-}
-```
+**Made with Java and ❤️ by Xalid Shikhverdiyev**
 
 <br>
 
-**Made with ❤️ and Java by Xalid Shikhverdiyev**
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:312E81,60:7C3AED,100:00D9FF&height=180&section=footer&text=Happy%20Coding!&fontSize=36&fontColor=FFFFFF&animation=fadeIn&fontAlignY=70" width="100%" alt="Happy Coding"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,30:312E81,65:7C3AED,100:00D9FF&height=180&section=footer&text=TO%20BE%20CONTINUED...&fontSize=28&fontColor=FFFFFF&animation=twinkling&fontAlignY=70" alt="Animated Footer"/>
 
 </div>
