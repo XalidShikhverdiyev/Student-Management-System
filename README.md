@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./download.gif" width="100%" alt="Pixel Art Animation"/>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/XalidShikhverdiyev/Student-Management-System/main/download.gif" width="100%" alt="Pixel Art Animation"/>
+</div>
 
 <br><br>
 
