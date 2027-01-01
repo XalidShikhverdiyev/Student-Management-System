@@ -45,7 +45,7 @@ public class StudentService {
         return newList;
     }
 
-    public Student updateStudent(String oldName , String oldSurname , Integer oldAge , String name , String surname ,Integer age ,  Integer gradYear , Double grade , Integer classNo , String course) {
+    public Student updateStudent(String oldName , String oldSurname , Integer oldAge , String name , String surname ,Integer age ,  Integer gradYear , Double grade , Integer classNo , String course , String email) {
 
         var st = getAllStudent();
         Iterator<Student> iterator = st.iterator();
@@ -63,6 +63,7 @@ public class StudentService {
                 student.setGrade(grade);
                 student.setClassNo(classNo);
                 student.setCourse(course);
+                student.setEmail(email);
 
                 return student;
             }

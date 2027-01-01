@@ -8,8 +8,9 @@ public class Student {
     private Double grade;
     private Integer classNo;
     private String course;
+    private String email;
 
-    public Student(String name, String surname, Integer age, Integer gradYear, Double grade, Integer classNo, String course) {
+    public Student(String name, String surname, Integer age, Integer gradYear, Double grade, Integer classNo, String course , String email) {
         this.name = name;
         this.surname = surname;
         this.age = age;
@@ -17,6 +18,7 @@ public class Student {
         this.grade = grade;
         this.classNo = classNo;
         this.course = course;
+        this.email = email;
     }
 
     public String getName() {
@@ -75,12 +77,21 @@ public class Student {
         this.course = course;
     }
 
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
     @Override
     public String toString() {
         return "========== STUDENT INFO ==========\n" +
                 "Name: " + name + "\n" +
                 "Surname: " + surname + "\n" +
                 "Age: " + age + "\n" +
+                "Email: " + email + "\n" +
                 "Graduation Year: " + gradYear + "\n" +
                 "Grade: " + grade + "\n" +
                 "Class No: " + classNo + "\n" +

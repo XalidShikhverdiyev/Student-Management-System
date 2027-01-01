@@ -40,7 +40,10 @@ void main() {
                     Integer classNo = scanner.nextInt();
                     System.out.println("Enter Course");
                     String course = scanner.next();
-                    var student = new Student(name , surname , age , gradYear , grade , classNo , course);
+                    System.out.println("Enter Email");
+                    String email = scanner.next();
+
+                    var student = new Student(name , surname , age , gradYear , grade , classNo , course , email);
                     studentService.addStudentInfo(student);
 
                     break;
@@ -106,6 +109,8 @@ void main() {
                     Integer updateClassNO = scanner.nextInt();
                     System.out.println("Enter Updated Course");
                     String updateCourse = scanner.next();
+                    System.out.println("Enter Updated Email");
+                    String updateEmail = scanner.next();
                     Student updatedStudent = studentService.updateStudent(
                             searchNameForUpdate ,
                             searchSurnameForUpdate ,
@@ -116,7 +121,8 @@ void main() {
                             updateGradYear ,
                             updateGrade ,
                             updateClassNO ,
-                            updateCourse
+                            updateCourse ,
+                            updateEmail
                     );
 
                     if(updatedStudent != null){
